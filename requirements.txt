@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+tzdata
+pyswisseph; python_version < "3.13"
